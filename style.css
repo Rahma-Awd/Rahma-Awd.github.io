@@ -257,3 +257,4 @@ h1, h2, h3, p { margin: 0; }
 /* smaller icon circles */
 .contact__mail .ico { width: .6em; height: .6em; padding: .3em; }
 .contact__links a .ico { width: 14px; height: 14px; padding: 8px; }
+.hero__text .hero__actions { margin-top: 10px; }
