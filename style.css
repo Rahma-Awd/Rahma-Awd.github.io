@@ -278,7 +278,7 @@ h1, h2, h3, p { margin: 0; }
 .card--featured .card__no { color: #d9b8a5; }
 .card--featured .card__meta h3, .card--featured:hover .card__meta h3 { color: #fff; }
 .card--featured .card__meta em { color: #d9b8a5; }
-.card__badge { display: inline-flex; align-items: center; gap: 6px; margin: 2px 0 14px 4px; padding: 7px 14px; border-radius: 999px; background: #d9b8a5; color: #3b2519; font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+
 .card__view { position: absolute; right: 16px; bottom: 16px; z-index: 2; display: inline-flex; gap: 8px; align-items: center; padding: 11px 18px; border-radius: 999px; background: #fff; color: #3b2519; font-size: 14px; font-weight: 700; box-shadow: 0 8px 22px rgba(0,0,0,.25); opacity: 0; transform: translateY(8px); transition: opacity .3s ease, transform .3s ease; }
 .card__view i { font-style: normal; display: inline-block; transition: transform .3s ease; }
 .card--featured:hover .card__view, .card--featured:focus-visible .card__view { opacity: 1; transform: none; }
