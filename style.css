@@ -165,11 +165,6 @@ h1, h2, h3, p { margin: 0; }
 .note { position: absolute; left: 6px; top: -46px; font-family: "Caveat", cursive; font-size: 26px; line-height: 1; color: var(--accent); transform: rotate(-7deg); white-space: nowrap; pointer-events: none; }
 .note svg { position: absolute; left: 62px; top: 14px; width: 38px; height: 30px; fill: none; stroke: var(--accent); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 
-/* hero: spinning badge */
-.badge { position: absolute; right: var(--pad); top: -8px; width: clamp(84px, 11vw, 132px); aspect-ratio: 1; display: grid; place-items: center; }
-.badge svg { position: absolute; inset: 0; width: 100%; height: 100%; animation: spin 22s linear infinite; }
-.badge text { font-family: var(--font); font-size: 9.6px; font-weight: 700; letter-spacing: .06em; fill: var(--ink); }
-.badge span { display: grid; place-items: center; width: 38%; aspect-ratio: 1; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 800; font-size: clamp(12px, 1.5vw, 18px); letter-spacing: -0.03em; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
 /* marker highlight on accent words in titles */
@@ -203,10 +198,9 @@ h1, h2, h3, p { margin: 0; }
 
 @media (max-width: 640px) {
   .note { display: none; }
-  .badge { position: static; margin: 0 0 20px auto; width: 84px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .w, .wave, .badge svg, .caret, .contact__mail:hover { animation: none !important; }
+  .w, .wave, .caret, .contact__mail:hover { animation: none !important; }
   .squiggle path { stroke-dashoffset: 0; animation: none; }
   .title .accent { background-size: 100% 100%; transition: none; }
   .card__img { transform: none !important; }
