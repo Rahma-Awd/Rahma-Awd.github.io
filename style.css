@@ -247,3 +247,5 @@ h1, h2, h3, p { margin: 0; }
 .contact__mail .ico { width: 1em; height: 1em; flex: none; }
 .contact__links a .ico { width: 20px; height: 20px; flex: none; }
 .contact__mail span { word-break: break-all; }
+.contact__mail .ico, .contact__links a .ico { color: var(--accent); transition: color .2s; }
+.contact__mail:hover .ico, .contact__links a:hover .ico { color: #d9b8a5; }
