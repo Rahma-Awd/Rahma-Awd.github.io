@@ -56,11 +56,6 @@ h1, h2, h3, p { margin: 0; }
 .hero__lead { max-width: 420px; font-size: clamp(16px, 1.6vw, 19px); color: var(--muted); letter-spacing: -0.01em; }
 .hero__actions { display: flex; gap: 10px; flex-wrap: wrap; }
 
-.stats { margin-top: clamp(36px, 5vw, 64px); display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
-.stats li { padding: 22px 0; display: flex; flex-direction: column; gap: 2px; }
-.stats li + li { padding-left: clamp(16px, 3vw, 32px); border-left: 1px solid var(--line); }
-.stats b { font-size: clamp(28px, 4vw, 44px); font-weight: 800; letter-spacing: -0.05em; line-height: 1.1; }
-.stats span { font-size: 13px; color: var(--muted); }
 
 /* Image strip */
 .strip { margin-top: clamp(24px, 4vw, 48px); overflow: hidden; }
@@ -231,8 +226,6 @@ h1, h2, h3, p { margin: 0; }
   .work { grid-template-columns: 1fr; }
   .card__meta { flex-wrap: wrap; row-gap: 2px; }
   .card__meta em { width: 100%; text-align: left; padding-left: 27px; }
-  .stats li + li { padding-left: 14px; }
-  .stats span { font-size: 12px; }
-  .hero__actions { width: 100%; }
+      .hero__actions { width: 100%; }
   .hero__actions .btn { flex: 1; }
 }
