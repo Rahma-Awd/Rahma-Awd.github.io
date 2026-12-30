@@ -258,3 +258,14 @@ h1, h2, h3, p { margin: 0; }
 .contact__mail .ico { width: .6em; height: .6em; padding: .3em; }
 .contact__links a .ico { width: 14px; height: 14px; padding: 8px; }
 .hero__text .hero__actions { margin-top: 10px; }
+
+/* Polaroid frames */
+.strip { padding: 34px 0 44px; margin-top: 0; }
+.strip__set { gap: clamp(20px, 3vw, 36px); padding-right: clamp(20px, 3vw, 36px); align-items: flex-start; }
+.strip__item { aspect-ratio: auto; width: clamp(200px, 24vw, 330px); padding: 12px 12px 52px; background: #fff; border-radius: 4px; box-shadow: 0 10px 26px rgba(37,37,37,.16), 0 2px 5px rgba(37,37,37,.1); transform: rotate(var(--r, -3deg)); transition: transform .35s ease, box-shadow .35s ease; position: relative; overflow: visible; }
+.strip__item:nth-child(odd) { --r: -3.5deg; }
+.strip__item:nth-child(even) { --r: 2.5deg; margin-top: 18px; }
+.strip__item:nth-child(3n) { --r: -1.5deg; }
+.strip__item img { aspect-ratio: 1 / 1; border-radius: 2px; background: linear-gradient(135deg, #ececec, #dcd2cb); }
+.strip__item:hover { transform: rotate(0) scale(1.04); box-shadow: 0 18px 36px rgba(37,37,37,.22); z-index: 2; }
+@media (prefers-reduced-motion: reduce) { .strip__item { transform: none; } }
