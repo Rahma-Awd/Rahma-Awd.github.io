@@ -53,7 +53,9 @@ h1, h2, h3, p { margin: 0; }
 .hero__kicker i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
 .hero__title { margin-top: 18px; font-size: clamp(48px, 10.5vw, 132px); font-weight: 800; line-height: .96; letter-spacing: -0.06em; }
 .hero__foot { margin-top: clamp(28px, 4vw, 48px); display: flex; justify-content: space-between; align-items: flex-end; gap: 28px; flex-wrap: wrap; }
-.hero__lead { max-width: 420px; font-size: clamp(16px, 1.6vw, 19px); color: var(--muted); letter-spacing: -0.01em; }
+.hero__text { display: flex; flex-direction: column; gap: 14px; max-width: 520px; }
+.hero__about { max-width: 520px; font-size: clamp(15px, 1.4vw, 17px); color: var(--muted); letter-spacing: -0.01em; line-height: 1.55; }
+.hero__lead { max-width: 520px; color: var(--ink) !important; font-weight: 600; font-size: clamp(16px, 1.6vw, 19px); color: var(--muted); letter-spacing: -0.01em; }
 .hero__actions { display: flex; gap: 10px; flex-wrap: wrap; }
 
 
