@@ -241,3 +241,9 @@ h1, h2, h3, p { margin: 0; }
 .exp__row:hover { background: var(--accent); color: #fff; padding-inline: 16px; }
 .exp__row:hover .exp__date, .exp__row:hover p { color: #e9d9cf; }
 @media (max-width: 720px) { .exp__row { grid-template-columns: 1fr; gap: 6px; } }
+
+/* contact icons (left of text) */
+.contact__mail, .contact__links a { display: inline-flex; align-items: center; gap: 12px; }
+.contact__mail .ico { width: 1em; height: 1em; flex: none; }
+.contact__links a .ico { width: 20px; height: 20px; flex: none; }
+.contact__mail span { word-break: break-all; }
