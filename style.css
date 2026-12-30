@@ -231,3 +231,13 @@ h1, h2, h3, p { margin: 0; }
       .hero__actions { width: 100%; }
   .hero__actions .btn { flex: 1; }
 }
+
+/* experience */
+.exp { margin-top: clamp(32px, 5vw, 56px); border-top: 1px solid var(--ink); }
+.exp__row { display: grid; grid-template-columns: 220px 1fr; gap: 24px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid var(--line); transition: padding .3s ease, background .3s ease, color .3s ease; }
+.exp__date { font-size: 13px; font-weight: 700; color: var(--accent); transition: color .3s ease; }
+.exp__row h3 { font-size: clamp(20px, 2.6vw, 32px); font-weight: 700; letter-spacing: -0.04em; line-height: 1.15; }
+.exp__row p { margin-top: 6px; font-size: 15px; color: var(--muted); transition: color .3s ease; }
+.exp__row:hover { background: var(--accent); color: #fff; padding-inline: 16px; }
+.exp__row:hover .exp__date, .exp__row:hover p { color: #e9d9cf; }
+@media (max-width: 720px) { .exp__row { grid-template-columns: 1fr; gap: 6px; } }
