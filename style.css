@@ -254,3 +254,6 @@ h1, h2, h3, p { margin: 0; }
 .contact__mail .ico { width: .8em; height: .8em; padding: .35em; }
 .contact__links a .ico { width: 18px; height: 18px; padding: 10px; }
 .contact__mail:hover .ico, .contact__links a:hover .ico { background: #d9b8a5; color: var(--accent); transform: scale(1.08); }
+/* smaller icon circles */
+.contact__mail .ico { width: .6em; height: .6em; padding: .3em; }
+.contact__links a .ico { width: 14px; height: 14px; padding: 8px; }
