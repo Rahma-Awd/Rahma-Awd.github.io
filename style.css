@@ -271,15 +271,15 @@ h1, h2, h3, p { margin: 0; }
 @media (prefers-reduced-motion: reduce) { .strip__item { transform: none; } }
 
 /* Featured case-study card (Talib Alillm) */
-.card--featured { position: relative; padding: clamp(14px, 2.2vw, 26px); border-radius: 26px; background: radial-gradient(120% 140% at 85% 0%, #7a5340 0%, #5c3d2e 45%, #3b2519 100%); color: #fff; overflow: hidden; box-shadow: 0 24px 60px rgba(59,37,25,.28); transition: transform .4s ease, box-shadow .4s ease; }
-.card--featured:hover { transform: translateY(-4px); box-shadow: 0 32px 70px rgba(59,37,25,.36); }
-.card--featured .card__img { border-radius: 16px; position: relative; background: #3b2519; }
+.card--featured { position: relative; padding: clamp(14px, 2.2vw, 26px); border-radius: 26px; background: radial-gradient(120% 140% at 85% 0%, #3a3a3a 0%, #252525 45%, #111111 100%); color: #fff; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,.28); transition: transform .4s ease, box-shadow .4s ease; }
+.card--featured:hover { transform: translateY(-4px); box-shadow: 0 32px 70px rgba(0,0,0,.36); }
+.card--featured .card__img { border-radius: 16px; position: relative; background: #111111; }
 .card--featured .card__meta { border-bottom: 0; padding: 18px 4px 4px; }
 .card--featured .card__no { color: #d9b8a5; }
 .card--featured .card__meta h3, .card--featured:hover .card__meta h3 { color: #fff; }
 .card--featured .card__meta em { color: #d9b8a5; }
 
-.card__view { position: absolute; right: 16px; bottom: 16px; z-index: 2; display: inline-flex; gap: 8px; align-items: center; padding: 11px 18px; border-radius: 999px; background: #fff; color: #3b2519; font-size: 14px; font-weight: 700; box-shadow: 0 8px 22px rgba(0,0,0,.25); opacity: 0; transform: translateY(8px); transition: opacity .3s ease, transform .3s ease; }
+.card__view { position: absolute; right: 16px; bottom: 16px; z-index: 2; display: inline-flex; gap: 8px; align-items: center; padding: 11px 18px; border-radius: 999px; background: #fff; color: #111111; font-size: 14px; font-weight: 700; box-shadow: 0 8px 22px rgba(0,0,0,.25); opacity: 0; transform: translateY(8px); transition: opacity .3s ease, transform .3s ease; }
 .card__view i { font-style: normal; display: inline-block; transition: transform .3s ease; }
 .card--featured:hover .card__view, .card--featured:focus-visible .card__view { opacity: 1; transform: none; }
 .card--featured:hover .card__view i { transform: translateX(4px); }
